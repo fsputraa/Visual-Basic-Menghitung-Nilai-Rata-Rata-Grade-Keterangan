@@ -1,0 +1,40 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+NILAIALGORITMADANPEMOGRAMANbyNando
+</name>
+</assembly>
+<members>
+<member name="P:NILAI_ALGORITMA_DAN_PEMOGRAMAN_by_Nando.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:NILAI_ALGORITMA_DAN_PEMOGRAMAN_by_Nando.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="P:NILAI_ALGORITMA_DAN_PEMOGRAMAN_by_Nando.My.Resources.Resources._33">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:NILAI_ALGORITMA_DAN_PEMOGRAMAN_by_Nando.My.Resources.Resources._38">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:NILAI_ALGORITMA_DAN_PEMOGRAMAN_by_Nando.My.Resources.Resources._63">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="P:NILAI_ALGORITMA_DAN_PEMOGRAMAN_by_Nando.My.Resources.Resources.STMIK_LOGO">
+	<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member><member name="T:NILAI_ALGORITMA_DAN_PEMOGRAMAN_by_Nando.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+</members>
+</doc>
